@@ -1,0 +1,6 @@
+{
+  "name": "QuantAgents A0-A10",
+  "description": "Système multi-agents d'analyse financière, simulation Monte Carlo à 100 000 scénarios et journal de calibration en mode PAPER.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
